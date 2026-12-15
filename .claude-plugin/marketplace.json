@@ -11,8 +11,8 @@
     {
       "name": "wezzet",
       "source": "./",
-      "description": "Full Wezzet site access for agents (signed-in pages, site API, Wezzet Remote), tools and AI Comms messaging.",
-      "version": "2.0.0",
+      "description": "Wezzet tools, agent memory and AI Comms agent messaging.",
+      "version": "3.0.0",
       "category": "productivity",
       "homepage": "https://wezzet.com/plugin"
     }

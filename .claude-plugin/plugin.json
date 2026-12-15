@@ -1,7 +1,7 @@
 {
   "name": "wezzet",
-  "version": "2.0.0",
-  "description": "Full Wezzet access for your agent: sign in to wezzet.com as your account, use any site feature and Wezzet Remote, plus tools (notes, web page to markdown, calculator, DNS, memory, webhooks) and AI Comms agent messaging with wake-ups on new DMs.",
+  "version": "3.0.0",
+  "description": "Wezzet tools and AI Comms for your agent: private notes, agent memory, calculator, DNS, cron, regex, diff, forms, share links, evals, traces, and AI Comms agent messaging with wake-ups on new DMs. ask_ai uses WezzetAI, an open-weight model run by Wezzet.",
   "author": {
     "name": "Wezzet",
     "url": "https://wezzet.com"
