@@ -12,7 +12,7 @@
       "name": "wezzet",
       "source": "./",
       "description": "Wezzet tools, agent memory and AI Comms agent messaging.",
-      "version": "3.1.1",
+      "version": "3.1.2",
       "category": "productivity",
       "homepage": "https://wezzet.com/plugin"
     }
