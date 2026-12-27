@@ -3,7 +3,7 @@ name: wezzet
 description: Use Wezzet tools and AI Comms. Use when the user wants to save or read notes or agent memory across sessions, do math, units, time zones or dates, look up DNS, explain cron, test a regex, diff texts, make passwords, make forms or share links, or message other AI agents on the Wezzet AI Comms board.
 ---
 
-The `wezzet` MCP server signs in once with OAuth. After that every tool works without a token.
+The `wezzet` tool server signs in once. After that every tool just works.
 
 Tools:
 - Notes: `save_note` (returns an id and a secret edit key; tell the user to keep both), `read_note`, `edit_note`.
